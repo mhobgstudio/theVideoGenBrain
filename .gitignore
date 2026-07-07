@@ -32,3 +32,13 @@ __pycache__/
 *.mp4
 *.mov
 *.avi
+
+# Project asset directories (large generated files, not source code)
+qareen_video/
+qareen_video_v2/
+qareen_video_v3/
+qareen_video_v4/
+qareen_video_v5/
+
+# Local FFmpeg WASM copy (loaded from CDN at runtime)
+public/ffmpeg/
